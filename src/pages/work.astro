@@ -1,12 +1,17 @@
-<!DOCTYPE html>
+---
+import '../styles/style.css';
+import Footer from '../components/Footer.astro';
+---
+
 <html lang="en">
     <head>
         <meta charset="UTF-8">
          <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Kyra Lee's Website</title>
         <link rel="icon" href="#" type="image/x-icon">
-        <link rel="stylesheet" href="style.css">
-        <script src="theme.js" defer></script>
+        <script>
+			import '../scripts/theme.js';
+		</script>
     </head>
 
 
@@ -26,12 +31,11 @@
             <button type="button" id="toggle-theme" hidden>Switch to dark mode</button>
             <nav>
                 <ul class="navbar">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About Me</a></li>
-                    <li><a href="work.html">Work</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="form-no-js.html">Contact no JS</a></li>
-                    <li><a href="form-with-js.html">Contact with JS</a></li>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Me</a></li>
+                    <li><a href="/work">Work</a></li>
+                    <li><a href="/form-no-js">Contact no JS</a></li>
+                    <li><a href="/form-with-js">Contact with JS</a></li>
                 </ul>
             </nav>
         </header>
