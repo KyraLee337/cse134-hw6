@@ -1,0 +1,23 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+
+export async function getStaticPaths() {
+    const projects = await getCollection('projects');
+    return projects.map((project) => ({
+        params: { id: project.id },
+        props: { project },
+    }));
+}
+const { project } = Astro.props;
+---
+
+<Layout>
+    <main>
+        <p><a href="/work">&larr; Back to projects</a></p>
+        <h2>{project.data.title}</h2>
+        <p><strong>Tech: </strong><i>{project.data.tech}</i></p>
+        <p>{project.data.summary}</p>
+        <p>{project.data.details}</p>
+    </main>
+</Layout>

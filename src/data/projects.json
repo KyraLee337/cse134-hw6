@@ -1,0 +1,25 @@
+[
+    {
+        "id":"dynamic-memory-alloc",
+        "title":"Dynamic Memory Allocator",
+        "tech":"C",
+        "summary":"A CSE 29 project that implemented malloc() and free()",
+        "details":" Implemented a custom memory allocator (malloc) function in C that utilized the best fit allocation policy for a 16 byte memory alignment. Engineered a custom free function supporting block coalescing with proper header and footer updates."
+    },
+
+    {
+        "id":"event-tracker",
+        "title":"Event Attendance Tracker",
+        "tech":"Python",
+        "summary":"A work project to keep track of event attendance data throughout the quarter",
+        "details":"Developed a program that analyzes up to 10 CSV files with attendance data and keeps track of new attendees vs. repeating attendees between events. Streamlined event logging for campus coordinators by parsing multi-event CSV datasets and generating repeat attendee."
+    },
+
+    {
+        "id":"club-finder",
+        "title":"UCSD Club Finder (In Progress)",
+        "tech":"Java, Spring Boot, PostgreSQL, Python",
+        "summary": "A web application that allows students to discover UCSD clubs.",
+        "details":"An in development web application that allows students to easily search for clubs based on their interests. Features include real time search, category filtering, and club detail pages."
+    }
+]

@@ -1,27 +1,25 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+const projects = await getCollection('projects');
 ---
 
 <Layout>
-        <main>
-            <h2>Projects</h2>
-        </main>
-        <article>
-            <h3><a href="#">Dynamic Memory Allocator</a> | <i>C</i></h3>
-            <p>A course project that involved implementing malloc() and free().</p>
-        </article> <br>
-        <article>
-            <h3><a href="#">Event Attendance Tracker</a> | <i>Python</i></h3>
-            <p>A work project that involved keeping track of attendance data throughout the entire quarter. Could parse through hundreds of lines of data.</p>
-        </article> <br>
-        <article>
-            <h3><a href="#">UCSD Club Finder</a> | <i>In progress</i></h3>
-            <p>A web application that allows students to easily discover UCSD clubs. Includes search and filtering features.</p>
-        </article>
+    <main>
+        <h2>Projects</h2>
+        {projects.map((project) => (
+            <article>
+                <h3>
+                    <a href={`/work/${project.id}`}>{project.data.title}</a> | <i>{project.data.tech}</i>
+                </h3>
+                <p>{project.data.summary}</p>
+            </article>
+        ))}
         <dialog open>
             <p>You have reached the end!</p>
             <form method="dialog">
                 <button>Close</button>
             </form>
         </dialog>
+    </main>
 </Layout>
