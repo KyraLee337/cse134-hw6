@@ -1,29 +1,9 @@
 ---
-import '../styles/style.css';
-import Footer from '../components/Footer.astro';
+import Layout from '../layouts/Layout.astro';
 ---
 
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Kyra Lee's Website</title>
-        <link rel="icon" href="#" type="image/x-icon">
-    </head>
-    <body>
-        <header>
-            <h1>Kyra Lee's Website</h1>
-            <button type="button" id="toggle-theme" hidden>Switch to dark mode</button>
-            <nav>
-                <ul class="navbar">
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/about">About Me</a></li>
-                    <li><a href="/work">Work</a></li>
-                    <li><a href="/form-no-js">Contact no JS</a></li>
-                    <li><a href="/form-with-js">Contact with JS</a></li>
-                </ul>
-            </nav>
-        </header>
+<Layout>
+    <main>
         <form action="https://httpbin.org/post" method="post">
             <label for="name">Enter Your Name [1-100 characters] (required): </label>
             <input type="text" name="name" id="name" autocomplete="name" placeholder="Jane Doe" minlength="1" maxlength="100" required/>
@@ -34,5 +14,5 @@ import Footer from '../components/Footer.astro';
             <input type="hidden" name="possible_bot" id="possible_bot" value="true"/>
             <button type="submit">Submit</button>
         </form>
-    </body>
-</html>
+    </main>
+</Layout>
