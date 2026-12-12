@@ -68,9 +68,9 @@ For a visitor, they would initially see the "Loading repo...", then if they get 
 To make navigation of the collection easier, I would use the order field to essentially rank projects from most valuable to least. For indexing, maybe having a count corresponding to which entry you are on would also help a visitor. That visual can tell you "Oh I'm x amount of the way through". For the ordering, I think I could figure out a way to use some sort of sort function that would order projects nicely. Maybe a filter would be nice to add as well, as it can help it finding specific entries.
 
 ### Question 5
-![img 1](https://media.discordapp.net/attachments/1134361249107423354/1581169599108358254/image.png?ex=6b1e2271&is=6b1cd0f1&hm=584155ab66a832dcb1aa4c4338086c9b52a7777e5d591b5fc1244eb8462a9a0d&=&format=webp&quality=lossless&width=841&height=1280)
-![img 2](https://media.discordapp.net/attachments/1134361249107423354/1581169913328963684/image.png?ex=6b1e22bc&is=6b1cd13c&hm=617a4b485c4b6209d181bb6c6c4f3779d64cf126c29eabb1c4f60a8195db6afe&=&format=webp&quality=lossless&width=691&height=768)
-![img 3](https://media.discordapp.net/attachments/1134361249107423354/1581170088600408134/image.png?ex=6b1e22e5&is=6b1cd165&hm=799e389b42d518c6282392921a8c1727b5f04324f38569f819eb3654d1167021&=&format=webp&quality=lossless&width=632&height=768)
+![img 1](screenshots/ss1.png)
+![img 2](screenshots/ss2.png)
+![img 3](screenshots/ss3.png)
 
 ### What did the AI recommend? Point to the code in your repository that supports or contradicts its reasoning.
 The AI recommended to explicitly link the `<select>` to the `<repo-status>` with attributes. I mean if we look at `[id].astro`, that is something that isn't happening right now and it would make sense to put them together. having them be somewhat different doesn't actually make sense in this context, as they do go together.
