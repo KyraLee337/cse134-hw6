@@ -252,3 +252,7 @@ repo-status .muted {
 repo-status[view="compact"] {
     display: none;
 }
+
+repo-status:empty {
+    display: none;
+}
