@@ -15,7 +15,7 @@ All commands are run from the root of the project, from a terminal:
 |`npm run build` | Validates content |
 | `npm run preview` | Local preview of produced files |
 
-* **Node.js Version Tested:** v24.21.0
+* **Node Version Tested:** v24.21.0
 * **Generated Output Folder:** `dist/`
 
 ## Rebuild Checks for Part 1/2:
@@ -23,10 +23,16 @@ All commands are run from the root of the project, from a terminal:
 ### Part 1 - Shared Layout `src/layouts/layout.astro`
 * **Shared Layout:** `src/layouts/layout.astro` gives the page a global style, navbar, and `Footer.astro` on every page.
 * **Rebuild Check:** If you edit the footer, it should reflect on every page after running `npm run build`.
+    * [Home](https://kyralee-cse134-hw6.netlify.app/)
+    * [About Me](https://kyralee-cse134-hw6.netlify.app/about/)
+    * [Work](https://kyralee-cse134-hw6.netlify.app/work/)
+    * [Contact](https://kyralee-cse134-hw6.netlify.app/form-with-js/)
 
 ### Part 2 - Content Collection `src/data/projects.json` and `src/content.config.mjs`
 * **Collection Source:** `src/data/projects.json` stores all project entries, which get validated at build time in `src/content.config.mjs`.
 * **Rebuild Check:** Adding a new entry to `src/data/projects.json` should add another project index/detail page when `npm run build` is run.
+    * [Work](https://kyralee-cse134-hw6.netlify.app/work/)
+    * [Club Finder](https://kyralee-cse134-hw6.netlify.app/work/club-finder/)
 
 ## Portfolio Walkthrough:
 ### Question 1:
