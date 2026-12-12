@@ -13,11 +13,23 @@ const { project } = Astro.props;
 ---
 
 <Layout>
+    <script>
+        import '../../scripts/repo.js';
+    </script>
     <main>
         <p><a href="/work">&larr; Back to projects</a></p>
         <h2>{project.data.title}</h2>
         <p><strong>Tech: </strong><i>{project.data.tech}</i></p>
         <p>{project.data.summary}</p>
         <p>{project.data.details}</p>
+        <section aria-labelledby="repo-status-heading">
+            <h3 id="repo-status-heading">Live Repo</h3>
+            <label for="repo-view-select">Detail: </label>
+            <select id="repo-view-select">
+                <option value="compact">Compact</option>
+                <option value = "detailed">Detailed</option>
+            </select>
+            <repo-status id="repo-widget" repo={project.data.repo}></repo-status>
+        </section>
     </main>
 </Layout>

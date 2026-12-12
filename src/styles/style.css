@@ -229,3 +229,26 @@ dad-jokes button:focus-visible, #toggle-details:focus {
     outline: 3px solid var(--main-text, #344e41);
     outline-offset: 2px;;
 }
+
+repo-status {
+    display: block;
+    padding: 1rem;
+    margin-top: 0.5rem;
+    border: 1px solid var(--joke-border, #588157);
+    border-radius: 5px;
+    background: var(--nav-background, transparent);
+    color: var(--joke-text, inherit);
+}
+
+repo-status ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.25rem;
+}
+
+repo-status .muted {
+    opacity: 0.5;
+}
+
+repo-status[view="compact"] {
+    display: none;
+}
